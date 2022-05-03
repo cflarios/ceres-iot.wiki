@@ -1,4 +1,6 @@
-# <p align="center"> Bienvenido a la wiki de Ceres IoT </p>
+# <p align="center"> ¡Bienvenido a la wiki de Ceres IoT! </p>
+
+<p align="center"> <img src="https://github.com/Sirius-py/Ceres_IoT/blob/Master/Imagenes/Logo_Ceres_null.png" title="Ceres IoT" alt="Ceres IoT" width="380" height="380"/>&nbsp;</p>
 
 ## ¿Qué es Ceres IoT?
 Es un sistema económico de monitoreo de plantas y agricultura en general, que posee un sistema de control de bombeo de agua con el propósito de realizar un regado automático de las plantas.
